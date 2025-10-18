@@ -32,33 +32,17 @@
 ## 🧠 3. Milestone Description 標準格式
 
 ```markdown
-# 🧠 Overview Boss Lv.5 Challenge
+🎯 Problem Definition (這個問題是什麼)
+Learners often fail to write a clear overview that summarizes main trends or overall patterns in Writing Task 1.
 
-### 🎯 目標 (Objective)
-修正過去作品中 Overview 部分的「不明確趨勢總結」問題，確保描述具邏輯對比與整體視角。
-
----
-
-### 🧩 對應 Wiki
-- [Overview Boss Wiki Page](../../wiki/Boss/OverviewBoss)
-- [Skill Deck: Trend Summary Template #03](../../wiki/SkillDeck/OverviewTemplates)
-
----
-
-### 📊 評估指標
-| 維度 | 判定條件 |
-|------|------------|
-| 任務完成 | 具體重寫 3 篇含 Overview 的作品 |
-| 錯誤頻率 | 連續 3 次無「模糊或重複描述」現象 |
-| 綜合表現 | Examiner 模擬評分 ≥ Band 7.0 |
-
----
-
-### 📈 狀態追蹤
-- [x] 分析歷史錯誤樣本  
-- [x] 產出修正版模板  
-- [ ] 實作 3 次反覆演練  
-- [ ] 提交最終檢測樣本  
+🔍Diagnostic Indicators (怎麼判斷它出現)
+Overview is too detailed or repetitive.
+No clear "main trend" sentence.
+The paragraph looks like data description rather than summary.
+🧩 Improvement Strategy (改進策略)
+Identify 2–3 main features before writing.
+Use overview signal phrases (Overall, In general, It is noticeable that...).
+Practice writing overview-only paragraphs.
 
 ---
 📅 **Due Date:** 2025-10-31  
