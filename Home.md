@@ -27,7 +27,7 @@
 - Overview is too detailed or repetitive.
 - No clear "main trend" sentence.
 - The paragraph looks like data description rather than summary.
-🧩 Improvement Strategy (改進策略)
+🧩 Improvement Strategy (解決策略)
 - Identify 2–3 main features before writing.
 - Use overview signal phrases (Overall, In general, It is noticeable that...).
 - Practice writing overview-only paragraphs.
