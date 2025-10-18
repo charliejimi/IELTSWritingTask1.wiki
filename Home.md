@@ -8,7 +8,7 @@
 ## ⚙️ 1. Wiki Dashboard 表格模板
 
 | 魔王名稱 | 錯誤分類 | 等級 | 狀態 | 對應 Milestone | 技能卡 |
-|-----------|------------|--------|---------|----------------|-------------|----------|
+|-----------|------------|--------|---------|----------------|----------|
 | 🧠 Overview Boss | Task Achievement | Lv.5 | 🟡 改善中 | [Milestone](../../milestone/3) | [Trend Template #03](../../wiki/SkillDeck/OverviewTemplates) |
 | ⚙️ Logic Boss | Coherence & Cohesion | Lv.4 | 🔴 待突破 | [Milestone](../../milestone/4) | [Grouping Card #07](../../wiki/SkillDeck/LogicConnectors) |
 | 🧩 Lexical Boss | Lexical Resource | Lv.6 | 🟢 穩定掌握 | [Milestone](../../milestone/5) | [Collocation Chain #22](../../wiki/SkillDeck/CollocationFixes) |
